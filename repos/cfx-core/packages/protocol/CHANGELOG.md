@@ -1,5 +1,19 @@
 # @cfxdevkit/protocol
 
+## 2.0.12
+
+### Patch Changes
+
+- chore(deps): bulk dependency update — security patches and latest versions
+  
+  - Updated security-critical packages: @noble/ciphers, @noble/hashes, @scure/bip32, @scure/bip39, @ledgerhq/hw-app-eth
+  - Updated dev tooling: @biomejs/biome, @changesets/cli, @moonrepo/cli, knip, vite
+  - Updated framework dependencies: react, react-dom, next, tailwindcss, postcss, viem, wagmi, hono
+  - Updated type definitions: @types/node, @types/react, @types/react-dom, @types/supertest
+  - Updated other dependencies: lucide-react, happy-dom, tsx, mermaid, typebox
+- Updated dependencies
+  - @cfxdevkit/cdk@2.0.13
+
 ## 2.0.11
 
 ### Patch Changes

@@ -14,6 +14,22 @@
     "@cfxdevkit/mcp-server",
     "@cfxdevkit/create",
     "@cfxdevkit/game-engine",
-    "@cfxdevkit/automation"
+    "@cfxdevkit/automation",
+    "@cfxdevkit/llm-agents",
+    "@cfxdevkit/cli",
+    "@cfxdevkit/codegen-contracts",
+    "@cfxdevkit/docs-pipeline",
+    "@cfxdevkit/cdk-repo-check",
+    "@cfxdevkit/arch-rules",
+    "@cfxdevkit/tooling-cli",
+    "@cfxdevkit/pi-customization",
+    "@cfxdevkit/arch-check",
+    "@cfxdevkit/docs-site",
+    "@cfxdevkit/workspace-utils",
+    "@cfxdevkit/example-showcase-public",
+    "@cfxdevkit/example-showcase-local",
+    "@cfxdevkit/example-cdk-starter",
+    "@cfxdevkit/example-showcase-ui",
+    "cfxdevkit-vscode-extension"
   ]
 }
