@@ -1,6 +1,6 @@
 {
   "name": "@cfxdevkit/keystore-server",
-  "version": "2.1.9",
+  "version": "2.1.10",
   "private": false,
   "description": "Standalone Hono keystore router extracted from devnode-server.",
   "type": "module",
@@ -29,16 +29,16 @@
   "dependencies": {
     "@cfxdevkit/cdk": "workspace:^",
     "@cfxdevkit/services": "workspace:^",
-    "hono": "^4.12.28"
+    "hono": "^4.13.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.3",
+    "@biomejs/biome": "^2.5.8",
     "@cfxdevkit/biome-config": "workspace:*",
     "@cfxdevkit/tsconfig": "workspace:*",
-    "@types/node": "^26.1.1",
+    "@types/node": "^26.2.0",
     "@typescript/typescript6": "^6.0.2",
     "typescript": "^7.0.2",
-    "vite": "^8.1.3",
+    "vite": "^8.2.1",
     "vite-plugin-dts": "^5.0.3",
     "vitest": "^4.1.10"
   },
