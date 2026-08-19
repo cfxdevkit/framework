@@ -47,7 +47,7 @@ jobs:
         run: pnpm run build && pnpm exec moon run :check --concurrency 1 && pnpm run security:check
 
       - name: Create release PR or publish
-        uses: changesets/action@v1
+        uses: changesets/action@v2
         with:
           version: pnpm exec changeset version
           publish: true
